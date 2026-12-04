@@ -5,15 +5,15 @@
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
   "metadata": {
-    "description": "Contratos civiles y consumo · España (220 formularios). Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-    "version": "1.1.0"
+    "description": "Contratos civiles y consumo — Demandas y solicitudes I · España (18 formularios). Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "formularios-contratos-consumo-y-danos",
       "source": "./",
-      "description": "Contratos civiles y consumo · España (220 formularios). Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-      "version": "1.1.0",
+      "description": "Contratos civiles y consumo — Demandas y solicitudes I · España (18 formularios). Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "2.0.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",

@@ -1,12 +1,12 @@
 {
   "name": "formularios-contratos-consumo-y-danos",
-  "version": "1.1.0",
-  "description": "Contratos civiles y consumo: 220 formularios revisados el 25-11-2026, cada uno convertido en una skill que lo rellena paso a paso. Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "version": "2.0.0",
+  "description": "Contratos civiles y consumo — Demandas y solicitudes I: 18 formularios revisados el 25-11-2026, cada uno convertido en una skill que lo rellena paso a paso. Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
   "author": {
     "name": "Derecho Virtual",
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
-  "displayName": "Contratos civiles y consumo · España",
+  "displayName": "Contratos civiles y consumo — Demandas y solicitudes I · España",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
